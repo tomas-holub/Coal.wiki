@@ -1,0 +1,32 @@
+# coal.js dirty mini-framework :)
+
+### Features
+* two way data binding
+* scope limited to childs of given element
+
+### Example of usage:
+###  HTML:
+<div id="place">
+    <input type="text" data-co-model="name"/>
+    <div data-co-value="name"></div>
+    <input type="text" data-co-model="surname"/>
+    <div data-co-value="surname"></div>
+</div>
+
+<div id="place1">
+    <input type="text" data-co-model="name"/>
+    <div data-co-value="name"></div>
+    <input type="text" data-co-model="surname"/>
+    <div data-co-value="surname"></div>
+</div>
+
+###  JS:
+    var app = coal.init('#place');
+    app.controller(function (scope) {
+        // do some stuff
+    });
+
+    var app = coal.init('#place1');
+    app.controller(function (scope) {
+        // do some stuff
+    });
