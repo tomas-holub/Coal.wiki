@@ -5,7 +5,10 @@
 * scope limited to childs of given element
 
 ### Example of usage:
+
 http://jsfiddle.net/hitchi/7n1n1tpn/
+
+
 ###  HTML:
 <div id="place">
     <input type="text" data-co-model="name"/>
