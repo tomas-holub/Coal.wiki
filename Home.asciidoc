@@ -6,7 +6,7 @@
 
 ### Example of usage:
 
-http://jsfiddle.net/hitchi/7n1n1tpn/
+http://jsfiddle.net/hitchi/7n1n1tpn/1/
 
 
 ###  HTML:
