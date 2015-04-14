@@ -1,4 +1,4 @@
-# coal.js dirty mini-framework :)
+# coal.js mini-framework
 
 ### Features
 * two way data binding
